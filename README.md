@@ -18,7 +18,7 @@ A code-free portfolio case study of an offline-first business management product
 
 ## Interface previews
 
-These screenshots come from the project’s design evidence. The source screens identify their displayed figures and transactions as fixture data; they are illustrative UI examples, not business-performance results. Account and store identity fields have been removed from the checkout image.
+The images below are generated UI mockups based on the original project interface images, not unmodified screenshots of a running site. Their labels, figures, and transactions are illustrative fixture data, not business-performance results; the checkout uses a placeholder store identity.
 
 ### Sales and receipt flow
 
